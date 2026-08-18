@@ -1,0 +1,29 @@
+# IntelliJ / IDE local state
+.idea/
+*.iml
+
+# Java / Maven build output
+target/
+out/
+*.class
+
+# Logs / compiler output
+*.log
+*.err
+compile_errors.txt
+compile_output.txt
+compile_test_errors.txt
+compile*.txt
+test_output.txt
+javac.*.args
+
+# Temporary generated source lists
+all_sources.txt
+all_src.txt
+sources.txt
+_filelist.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,7 @@
+package deviation.engine;
+
+/** 随机通道：一局游戏内相互独立的随机流。 */
+public enum RandomChannel {
+    INITIALIZATION, EXAM, PERTURBATION, EVENT, MOBILITY, DISTRIBUTION,
+    NPC_REACTION, NPC_ACADEMIC, IDENTITY, RELATIONSHIP, WORLD_RESPONSE, TIMETABLE, WEEKEND, BELIEF
+}
